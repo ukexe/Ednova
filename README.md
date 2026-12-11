@@ -1,151 +1,73 @@
-# EdNova - Online Education Platform
+# Ednova - Peer-to-Peer Skill Swap Platform
 
-## 🎯 Overview
+## Overview
+Ednova is a peer-to-peer skill swap platform that enables users to teach and learn skills through virtual sessions. The platform connects teachers and students, facilitating knowledge exchange through video conferencing.
 
-EdNova is a modern online education platform built with React, TypeScript, and Supabase, designed to facilitate seamless interaction between teachers and students. The platform supports real-time video sessions, course management, and interactive learning experiences.
+## Features
+- User Authentication (Teachers & Students)
+- Teacher Skill Assessment
+- Video Conferencing Integration (Jitsi Meet)
+- Session Scheduling
+- Notes Sharing
+- Ratings & Feedback System
 
-## ✨ Features
+## Tech Stack
+- Frontend: React with TypeScript
+- UI Framework: Material-UI
+- Backend: Supabase
+- Video Conferencing: Jitsi Meet
+- Form Management: Formik with Yup
+- Routing: React Router
 
-- **Authentication System**
-  - Secure user authentication with Supabase
-  - Role-based access control (Teacher/Student)
-  - User profile management
+## Getting Started
 
-- **Dashboard Systems**
-  - Dedicated teacher dashboard
-  - Student-specific dashboard
-  - Intuitive interface with Material-UI components
+### Prerequisites
+- Node.js (v14 or higher)
+- npm (v6 or higher)
 
-- **Session Management**
-  - Create and schedule teaching sessions
-  - Real-time video conferencing capabilities
-  - Session history and analytics
-
-- **User Experience**
-  - Responsive design for all devices
-  - Modern and clean UI with Material-UI
-  - Lazy loading for optimal performance
-
-## 🚀 Tech Stack
-
-- **Frontend**
-  - React 18.2.0
-  - TypeScript
-  - Material-UI (MUI) v5
-  - React Router v6
-  - Formik & Yup for form management
-  - Vite as build tool
-
-- **Backend**
-  - Supabase for backend services
-  - PostgreSQL database
-  - Real-time subscriptions
-
-## 📦 Prerequisites
-
-- Node.js (v16 or higher)
-- npm or yarn
-- Supabase account and project
-
-## 🛠️ Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/ednova.git
-   cd ednova
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Environment Setup**
-   - Copy `.env.example` to `.env`
-   - Fill in your Supabase credentials:
-     ```
-     VITE_SUPABASE_URL=your_supabase_url
-     VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
-     ```
-
-4. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-
-## 📝 Project Structure
-
-```
-ednova/
-├── src/
-│   ├── components/     # Reusable UI components
-│   ├── contexts/       # React contexts (Auth, etc.)
-│   ├── data/          # Data management and API calls
-│   ├── lib/           # Utility functions and helpers
-│   ├── pages/         # Page components
-│   └── types/         # TypeScript type definitions
-├── supabase/
-│   ├── schema.sql     # Database schema
-│   └── test_data.sql  # Sample data for testing
-└── public/            # Static assets
+### Installation
+1. Clone the repository
+```bash
+git clone [repository-url]
+cd ednova-app
 ```
 
-## 🗄️ Database Schema
+2. Install dependencies
+```bash
+npm install
+```
 
-The application uses a PostgreSQL database with the following main tables:
-- Users (Authentication and profiles)
-- Sessions (Teaching sessions)
-- Enrollments (Student-session relationships)
-- Messages (Communication records)
+3. Start the development server
+```bash
+npm run dev
+```
 
-Detailed schema can be found in `supabase/schema.sql`.
+The application will be available at `http://localhost:5173`
 
-## 🔒 Security
+## Project Structure
+```
+src/
+├── components/     # Reusable UI components
+├── pages/         # Page components
+├── hooks/         # Custom React hooks
+├── utils/         # Utility functions
+├── contexts/      # React contexts
+├── assets/        # Static assets
+├── lib/           # Third-party library configurations
+└── types/         # TypeScript type definitions
+```
 
-- Environment variables for sensitive data
-- Role-based access control
-- Supabase RLS (Row Level Security) policies
-- Protected routes implementation
+## Environment Variables
+Create a `.env` file in the root directory with the following variables:
+```
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
 
-## 🚀 Deployment
+## Contributing
+1. Create a new branch for your feature
+2. Make your changes
+3. Submit a pull request
 
-1. **Build the application**
-   ```bash
-   npm run build
-   ```
-
-2. **Preview the build**
-   ```bash
-   npm run preview
-   ```
-
-3. Deploy the `dist` folder to your preferred hosting service.
-
-## 📚 Available Scripts
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run lint` - Run ESLint
-- `npm run preview` - Preview production build
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👥 Authors
-
-- Udhaya Kumar - Initial work
-
-## 🙏 Acknowledgments
-
-- Material-UI for the component library
-- Supabase for backend services
-- React team for the amazing framework 
+## License
+[MIT License](LICENSE) 

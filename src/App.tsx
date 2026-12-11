@@ -19,6 +19,7 @@ const Profile = React.lazy(() => import('./pages/Profile'));
 const SessionsCreate = React.lazy(() => import('./pages/SessionsCreate'));
 const SessionsList = React.lazy(() => import('./pages/SessionsList'));
 const VideoSession = React.lazy(() => import('./pages/VideoSession'));
+const SkillTest = React.lazy(() => import('./pages/SkillTest'));
 
 // Create a theme instance
 const theme = createTheme({
@@ -180,6 +181,16 @@ function App() {
                     element={
                       <ProtectedRoute>
                         <VideoSession />
+                      </ProtectedRoute>
+                    }
+                  />
+                  <Route
+                    path="/skill-test"
+                    element={
+                      <ProtectedRoute>
+                        <RoleRoute allowedRole="teacher">
+                          <SkillTest />
+                        </RoleRoute>
                       </ProtectedRoute>
                     }
                   />
